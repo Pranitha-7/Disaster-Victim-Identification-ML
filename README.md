@@ -1,1 +1,1 @@
-victim-detection.onrender.com
+https://victim-detection.onrender.com/
